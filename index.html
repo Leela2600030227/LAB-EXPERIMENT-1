@@ -1,0 +1,412 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="University Student Activity Management Portal">
+
+    <title>Campus Connect - Student Activity Portal</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+            color: #222;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #17324d;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #245b85;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        main {
+            width: 90%;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        section {
+            background: white;
+            margin: 25px 0;
+            padding: 25px;
+            border-radius: 8px;
+        }
+
+        h2 {
+            color: #17324d;
+            margin-bottom: 15px;
+        }
+
+        .event-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        article {
+            flex: 1 1 250px;
+            background: #e8f0f6;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        article h3 {
+            color: #17324d;
+            margin-bottom: 10px;
+        }
+
+        aside {
+            background: #fff4d6;
+            padding: 15px;
+            margin-top: 15px;
+            border-left: 5px solid #e5a52e;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        label, legend {
+            font-weight: bold;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #888;
+            border-radius: 5px;
+            font-size: 15px;
+        }
+
+        fieldset {
+            padding: 15px;
+            border: 1px solid #aaa;
+            border-radius: 5px;
+        }
+
+        fieldset label {
+            font-weight: normal;
+        }
+
+        input[type="radio"],
+        input[type="checkbox"] {
+            width: auto;
+            margin-right: 8px;
+        }
+
+        .choice {
+            display: block;
+            margin: 8px 0;
+        }
+
+        button {
+            background-color: #245b85;
+            color: white;
+            padding: 12px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background-color: #17324d;
+        }
+
+        :focus-visible {
+            outline: 3px solid #a04400;
+            outline-offset: 3px;
+        }
+
+        footer {
+            background-color: #17324d;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 25px;
+        }
+
+        @media(max-width: 600px) {
+            nav a {
+                display: inline-block;
+                margin: 5px;
+            }
+
+            main {
+                width: 95%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Campus Connect</h1>
+        <p>Student Activity Management Portal</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#events">Events</a>
+        <a href="#activities">Activities</a>
+        <a href="#registration">Register</a>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="home">
+
+        <!-- Welcome Section -->
+        <section>
+            <h2>Welcome to Campus Connect</h2>
+            <p>
+                Discover university events, explore student activities
+                and participate in exciting campus programs.
+            </p>
+        </section>
+
+        <!-- Events Section -->
+        <section id="events">
+            <h2>Upcoming Events</h2>
+
+            <div class="event-container">
+
+                <article>
+                    <h3>Technical Fest</h3>
+                    <p>Date: 5 December 2026</p>
+                    <p>Time: 10:00 AM</p>
+                    <p>Explore technology and innovation.</p>
+                    <a href="#registration">Register</a>
+                </article>
+
+                <article>
+                    <h3>Cultural Fest</h3>
+                    <p>Date: 10 December 2026</p>
+                    <p>Time: 2:00 PM</p>
+                    <p>Enjoy music, dance and cultural programs.</p>
+                    <a href="#registration">Register</a>
+                </article>
+
+                <article>
+                    <h3>Sports Day</h3>
+                    <p>Date: 14 December 2026</p>
+                    <p>Time: 9:00 AM</p>
+                    <p>Participate in exciting sports activities.</p>
+                    <a href="#registration">Register</a>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Activities Section -->
+        <section id="activities">
+            <h2>University Activities</h2>
+
+            <article>
+                <h3>Student Clubs</h3>
+                <ul>
+                    <li>Programming Club</li>
+                    <li>Music Club</li>
+                    <li>Sports Club</li>
+                    <li>Arts Club</li>
+                    <li>Photography Club</li>
+                </ul>
+            </article>
+
+            <aside>
+                <h3>Important Notice</h3>
+                <p>
+                    Students should carry their university ID
+                    when attending campus events.
+                </p>
+            </aside>
+        </section>
+
+        <!-- Registration Form -->
+        <section id="registration">
+
+            <h2>Student Registration Form</h2>
+
+            <p>Fields marked with * are required.</p>
+
+            <form id="registrationForm">
+
+                <!-- Text Input -->
+                <label for="name">Full Name *</label>
+                <input type="text" id="name"
+                       name="name" required
+                       autocomplete="name">
+
+                <!-- Email Input -->
+                <label for="email">Email Address *</label>
+                <input type="email" id="email"
+                       name="email" required
+                       autocomplete="email">
+
+                <!-- Student ID -->
+                <label for="studentid">Student ID *</label>
+                <input type="text" id="studentid"
+                       name="studentid" required>
+
+                <!-- Dropdown -->
+                <label for="department">Department *</label>
+                <select id="department" name="department" required>
+                    <option value="">Select Department</option>
+                    <option>Computer Science</option>
+                    <option>Electronics</option>
+                    <option>Mechanical</option>
+                    <option>Civil</option>
+                    <option>Business</option>
+                </select>
+
+                <!-- Radio Buttons -->
+                <fieldset>
+                    <legend>Year of Study *</legend>
+
+                    <div class="choice">
+                        <input type="radio" id="first"
+                               name="year" value="First Year" required>
+                        <label for="first">First Year</label>
+                    </div>
+
+                    <div class="choice">
+                        <input type="radio" id="second"
+                               name="year" value="Second Year">
+                        <label for="second">Second Year</label>
+                    </div>
+
+                    <div class="choice">
+                        <input type="radio" id="third"
+                               name="year" value="Third Year">
+                        <label for="third">Third Year</label>
+                    </div>
+
+                    <div class="choice">
+                        <input type="radio" id="fourth"
+                               name="year" value="Fourth Year">
+                        <label for="fourth">Fourth Year</label>
+                    </div>
+                </fieldset>
+
+                <!-- Checkboxes -->
+                <fieldset>
+                    <legend>Select Events *</legend>
+
+                    <div class="choice">
+                        <input type="checkbox" id="technical"
+                               name="events" value="Technical Fest">
+                        <label for="technical">Technical Fest</label>
+                    </div>
+
+                    <div class="choice">
+                        <input type="checkbox" id="cultural"
+                               name="events" value="Cultural Fest">
+                        <label for="cultural">Cultural Fest</label>
+                    </div>
+
+                    <div class="choice">
+                        <input type="checkbox" id="sports"
+                               name="events" value="Sports Day">
+                        <label for="sports">Sports Day</label>
+                    </div>
+                </fieldset>
+
+                <!-- Textarea -->
+                <label for="message">
+                    Additional Information
+                </label>
+
+                <textarea id="message" name="message"
+                          rows="4"
+                          placeholder="Enter your interests or comments">
+                </textarea>
+
+                <!-- Consent -->
+                <div class="choice">
+                    <input type="checkbox" id="consent"
+                           name="consent" required>
+                    <label for="consent">
+                        I confirm that the information provided is correct.
+                    </label>
+                </div>
+
+                <!-- Submit -->
+                <button type="submit">
+                    Submit Registration
+                </button>
+
+                <p id="result" role="status" aria-live="polite"></p>
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Campus Connect</p>
+        <p>University Student Activity Management Portal</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        const form = document.getElementById("registrationForm");
+
+        form.addEventListener("submit", function(event) {
+            event.preventDefault();
+
+            const selectedEvents =
+                document.querySelectorAll(
+                    'input[name="events"]:checked'
+                );
+
+            const result = document.getElementById("result");
+
+            if (selectedEvents.length === 0) {
+                result.textContent =
+                    "Please select at least one event.";
+                return;
+            }
+
+            result.textContent =
+                "Registration submitted successfully!";
+
+            form.reset();
+        });
+    </script>
+
+</body>
+</html>
